@@ -48,7 +48,7 @@ vars = {
   # Three lines of non-changing comments so that
   # the commit queue can handle CLs rolling tsproxy
   # and whatever else without interference from each other.
-  'crossbench_revision': 'afb17b36716dd66df044a8abfa51bb33d44fb0b9',
+  'crossbench_revision': '2badae0da648e1acee24d83da074d02e33faa632',
   # Three lines of non-changing comments so that
   # the commit queue can handle CLs rolling webpagereplay
   # and whatever else without interference from each other.
@@ -98,4 +98,9 @@ hooks = [
                 '-vpython-tool', 'install',
     ],
   },
+  {
+    'name': 'wpr_archives',
+    'pattern': '.',
+    'action': ['cuj/crossbench/wpr/wpr-setup.sh']
+  }
 ]
