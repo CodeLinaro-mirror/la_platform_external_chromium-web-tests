@@ -42,13 +42,14 @@ vars = {
   'crossbench_git': 'https://chromium.googlesource.com/crossbench',
   'chromium_webpagereplay_git': 'https://chromium.googlesource.com/webpagereplay',
   'hjson_js_git': 'https://chromium.googlesource.com/external/github.com/hjson/hjson-js',
+  'perfetto_git': 'https://chromium.googlesource.com/external/github.com/google/perfetto.git',
   # This variable is overridden in Chromium's DEPS file.
   'build_with_chromium': False,
 
   # Three lines of non-changing comments so that
   # the commit queue can handle CLs rolling tsproxy
   # and whatever else without interference from each other.
-  'crossbench_revision': '2badae0da648e1acee24d83da074d02e33faa632',
+  'crossbench_revision': '5dbb6babedfb0b2779f418d64a2b35d3feb49dd2',
   # Three lines of non-changing comments so that
   # the commit queue can handle CLs rolling webpagereplay
   # and whatever else without interference from each other.
@@ -86,6 +87,8 @@ deps = {
         },
     ],
   },
+  'third_party/perfetto':
+    Var('perfetto_git') + '@' + '7a9a6a0587348bffd1796b66a1da33cc1ea421d8',
 }
 
 
@@ -102,5 +105,10 @@ hooks = [
     'name': 'wpr_archives',
     'pattern': '.',
     'action': ['cuj/crossbench/wpr/wpr-setup.sh']
+  },
+  {
+    'name': 'perfetto_venv',
+    'pattern': '.',
+    'action': ['third_party/perfetto/tools/install-build-deps', '--ui']
   }
 ]
