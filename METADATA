@@ -9,13 +9,13 @@ third_party {
   last_upgrade_date {
     year: 2025
     month: 12
-    day: 15
+    day: 25
   }
   homepage: "https://chromium.googlesource.com/chromium/web-tests"
   identifier {
     type: "Git"
     value: "https://chromium.googlesource.com/chromium/web-tests"
-    version: "40f61d576e5e7bb8092dc83cb39f2f3819fe70c5"
+    version: "555652394449aa30cc1fb5bec2cec6f118750a80"
     primary_source: true
   }
 }
