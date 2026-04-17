@@ -8,14 +8,14 @@ third_party {
   license_type: NOTICE
   last_upgrade_date {
     year: 2026
-    month: 2
-    day: 10
+    month: 3
+    day: 5
   }
   homepage: "https://chromium.googlesource.com/chromium/web-tests"
   identifier {
     type: "Git"
     value: "https://chromium.googlesource.com/chromium/web-tests"
-    version: "89684d70bea787ff38412e2d214f28dc5f27cc69"
+    version: "3e80796b9780c5560a125a043afe4c432b61aec6"
     primary_source: true
   }
 }
